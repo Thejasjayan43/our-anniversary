@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#160f16">
+    <meta name="description" content="A little love letter for my favorite person.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%99%A5%3C/text%3E%3C/svg%3E">
+    <title>For my favorite person</title>
+    <link rel="stylesheet" href="css/anniversary.css">
+    <script src="js/anniversary.js" defer></script>
+</head>
+<body>
+    <audio id="music" loop preload="none"></audio>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <main id="experience">
+        <section class="scene scene-welcome is-active" id="welcome" aria-labelledby="welcome-title">
+            <div class="welcome-card">
+                <p class="eyebrow">A little something, just for you</p>
+                <div class="heart-mark" aria-hidden="true">♥</div>
+                <h1 id="welcome-title">My chkre, nta heartil ollath kananoo? <span>😏💗</span></h1>
+                <p class="welcome-copy">I saved a little piece of my heart here for you.</p>
+                <button class="button button-primary" id="enter-button" type="button">
+                    Enter my heart <span aria-hidden="true">→</span>
+                </button>
+                <p class="date-note">A love letter, made on 12 · 12 · 2024</p>
+            </div>
+            <span class="scroll-hint" aria-hidden="true">made with all my love</span>
+        </section>
+
+        <section class="scene scene-letter" id="letter" aria-labelledby="letter-title" hidden>
+            <div class="chapter">
+                <p class="eyebrow">Chapter one · The little things</p>
+                <h2 id="letter-title">Nta chakkare, samayam poyath arinjillalle?</h2>
+                <div class="letter-copy">
+                    <p>I still remember you running away when I gave you that bouquet. And your first “I love you”—you said it by giving me a little flower.</p>
+                    <p>Even though college was pretty shit, you were the best thing I got from there. Not just from there, either.</p>
+                    <p>One thing you don't know 😏: I genuinely feel so happy when I see you in the evening. I don't know how, but no matter how stressed I am, seeing you makes me feel good and happy all of a sudden.</p>
+                    <p>One thing I don't like is your rude-ass sobhavam—not rude, just the mindathirikyal 🤬. But still, I love you to the moon and back, vaveyy.</p>
+                    <p>You are incredibly talented, beautiful, and empathetic. I'm so blessed to have you by my side, vave.</p>
+                </div>
+                <p class="sign-off">Sincerely, your Jayanta mon <span>♡</span></p>
+                <button class="button button-primary next-button" type="button" data-next="memories">
+                    Our favorite memories <span aria-hidden="true">→</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="scene scene-memories" id="memories" aria-labelledby="memories-title" hidden>
+            <div class="chapter chapter-wide">
+                <p class="eyebrow">Chapter two · Little moments, forever</p>
+                <h2 id="memories-title">My top five favorite pictures of us <span>😏💗</span></h2>
+                <p class="chapter-intro">Every one of these feels like a little piece of home.</p>
+                <div class="photo-grid" id="couple-photos" aria-label="Our five favorite photos"></div>
+
+                <div class="favorite-panel">
+                    <div class="favorite-copy">
+                        <p class="eyebrow">And one special favorite</p>
+                        <h3>My favorite picture of you 😂</h3>
+                        <p>Because somehow you get even more beautiful every time I look.</p>
+                    </div>
+                    <figure class="photo-card favorite-photo" id="favorite-photo"></figure>
+                </div>
+                <button class="button button-primary next-button" type="button" data-next="ending">
+                    One last thing <span aria-hidden="true">→</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="scene scene-ending" id="ending" aria-labelledby="ending-title" hidden>
+            <div class="chapter ending-card">
+                <p class="eyebrow">Chapter three · Always you</p>
+                <div class="heart-mark heart-mark-small" aria-hidden="true">♥</div>
+                <h2 id="ending-title">I'm happiest when I'm with you.</h2>
+                <div class="letter-copy ending-copy">
+                    <p>I want to cherish every moment with you, my sweetie. One of my biggest dreams is to build a life together—sharing the little everyday things, staying up too late, and holding each other close.</p>
+                    <p>Yeh, I'm wild—but orupad paranj kolam aakkunilla 😏</p>
+                    <p class="last-line">Last but not least: <strong>I LOVE YOU LIKE THE SPACE</strong>, my love. ♡</p>
+                </div>
+                <p class="sign-off">Happy anniversary, my love <span>♡</span></p>
+                <p class="date-note">12 · 12 · 2024</p>
+                <button class="button button-quiet" id="replay-button" type="button">Read it all again ↺</button>
+            </div>
+        </section>
+    </main>
+
+    <div class="music-control">
+        <button id="music-button" class="music-button" type="button" aria-pressed="false" aria-label="Play background music">
+            <span aria-hidden="true">♫</span> <span id="music-label">Play our song</span>
+        </button>
+        <p id="music-status" class="music-status" aria-live="polite"></p>
+    </div>
+
+    <div class="progress-dots" aria-label="Story progress">
+        <span class="progress-dot is-current"></span>
+        <span class="progress-dot"></span>
+        <span class="progress-dot"></span>
+        <span class="progress-dot"></span>
+    </div>
+</body>
+</html>
